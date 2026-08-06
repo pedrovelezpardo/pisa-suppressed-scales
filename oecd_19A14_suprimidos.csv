@@ -1,0 +1,272 @@
+Scale,Country/economy
+ICTRES,Austria
+ICTRES,Belgium
+ICTRES,Czech Republic
+ICTRES,Denmark
+ICTRES,Estonia
+ICTRES,Finland
+ICTRES,Greece
+ICTRES,Hungary
+ICTRES,Iceland
+ICTRES,Israel
+ICTRES,Italy
+ICTRES,Japan
+ICTRES,Korea
+ICTRES,Latvia
+ICTRES,Lithuania
+ICTRES,Netherlands
+ICTRES,Norway
+ICTRES,Poland
+ICTRES,Slovenia
+ICTRES,Spain
+ICTRES,Switzerland
+ICTRES,Croatia
+ICTRES,Georgia
+ICTRES,Hong Kong - China
+ICTRES,Kazakhstan
+ICTRES,Kosovo
+ICTRES,Macao - China
+ICTRES,Mongolia
+ICTRES,North Macedonia
+ICTRES,Serbia
+ICTRES,Ukraine
+ICTRES,Uzbekistan
+INFOSEEK,France
+INFOSEEK,Germany
+INFOSEEK,Ireland
+INFOSEEK,Japan
+INFOSEEK,Spain
+INFOSEEK,Singapore
+FEELSAFE,Republic of Moldova
+RELATST,Brunei Darussalam
+RELATST,Cambodia
+RELATST,Indonesia
+RELATST,Macao - China
+RELATST,Malaysia
+RELATST,Morocco
+RELATST,Philippines
+RELATST,Uzbekistan
+SCHRISK,Hungary
+SCHRISK,Guatemala
+SCHRISK,Paraguay
+BELONG,Kosovo
+GROSAGR,Estonia
+GROSAGR,Japan
+ANXMAT,Indonesia
+ANXMAT,Philippines
+ANXMAT,Thailand
+MATHEFF,El Salvador
+MATHEFF,Indonesia
+MATHEFF,Kazakhstan
+MATHEFF,Thailand
+MATHPERS,Guatemala
+FAMCON,Denmark
+FAMCON,Finland
+FAMCON,Mexico
+FAMCON,Baku - Azerbaijan
+FAMCON,Chinese Taipei
+FAMCON,El Salvador
+FAMCON,Georgia
+FAMCON,Indonesia
+FAMCON,Jordan
+FAMCON,Kazakhstan
+FAMCON,Macao - China
+FAMCON,Malaysia
+FAMCON,Mongolia
+FAMCON,Palestinian Authority
+FAMCON,Philippines
+FAMCON,Qatar
+FAMCON,Republic of Moldova
+FAMCON,Romania
+FAMCON,Saudi Arabia
+FAMCON,Thailand
+FAMCON,Ukraine
+FAMCON,United Arab Emirates
+FAMCON,Uzbekistan
+ASSERAGR,Colombia
+ASSERAGR,Mexico
+ASSERAGR,Albania
+ASSERAGR,Baku - Azerbaijan
+ASSERAGR,Bulgaria
+ASSERAGR,Cambodia
+ASSERAGR,Dominican Republic
+ASSERAGR,El Salvador
+ASSERAGR,Georgia
+ASSERAGR,Guatemala
+ASSERAGR,Indonesia
+ASSERAGR,Jordan
+ASSERAGR,Kazakhstan
+ASSERAGR,Kosovo
+ASSERAGR,Malaysia
+ASSERAGR,Mongolia
+ASSERAGR,Morocco
+ASSERAGR,North Macedonia
+ASSERAGR,Palestinian Authority
+ASSERAGR,Panama
+ASSERAGR,Paraguay
+ASSERAGR,Peru
+ASSERAGR,Philippines
+ASSERAGR,Qatar
+ASSERAGR,Republic of Moldova
+ASSERAGR,Saudi Arabia
+ASSERAGR,Thailand
+ASSERAGR,United Arab Emirates
+ASSERAGR,Uzbekistan
+ASSERAGR,Viet Nam
+COOPAGR,Belgium
+COOPAGR,Latvia
+COOPAGR,Slovak Republic
+COOPAGR,Slovenia
+COOPAGR,Albania
+COOPAGR,Argentina
+COOPAGR,Baku - Azerbaijan
+COOPAGR,Brazil
+COOPAGR,Brunei Darussalam
+COOPAGR,Bulgaria
+COOPAGR,Dominican Republic
+COOPAGR,Georgia
+COOPAGR,Indonesia
+COOPAGR,Jamaica
+COOPAGR,Jordan
+COOPAGR,Kazakhstan
+COOPAGR,Kosovo
+COOPAGR,Malaysia
+COOPAGR,Mongolia
+COOPAGR,Montenegro
+COOPAGR,Morocco
+COOPAGR,North Macedonia
+COOPAGR,Palestinian Authority
+COOPAGR,Panama
+COOPAGR,Philippines
+COOPAGR,Qatar
+COOPAGR,Republic of Moldova
+COOPAGR,Saudi Arabia
+COOPAGR,Serbia
+COOPAGR,Thailand
+COOPAGR,Ukraine
+COOPAGR,United Arab Emirates
+COOPAGR,Uzbekistan
+CURIOAGR,Brunei Darussalam
+CURIOAGR,Cambodia
+CURIOAGR,Morocco
+CURIOAGR,Viet Nam
+EMOCOAGR,Albania
+EMOCOAGR,Baku - Azerbaijan
+EMOCOAGR,Cambodia
+EMOCOAGR,Jordan
+EMOCOAGR,Kosovo
+EMOCOAGR,Mongolia
+EMOCOAGR,Morocco
+EMOCOAGR,North Macedonia
+EMOCOAGR,Palestinian Authority
+EMOCOAGR,Philippines
+EMOCOAGR,Qatar
+EMOCOAGR,Uzbekistan
+EMPATAGR,Colombia
+EMPATAGR,Costa Rica
+EMPATAGR,Mexico
+EMPATAGR,Slovenia
+EMPATAGR,Albania
+EMPATAGR,Baku - Azerbaijan
+EMPATAGR,Brazil
+EMPATAGR,Dominican Republic
+EMPATAGR,El Salvador
+EMPATAGR,Indonesia
+EMPATAGR,Jamaica
+EMPATAGR,Jordan
+EMPATAGR,Kazakhstan
+EMPATAGR,Kosovo
+EMPATAGR,Malaysia
+EMPATAGR,Mongolia
+EMPATAGR,Montenegro
+EMPATAGR,Morocco
+EMPATAGR,North Macedonia
+EMPATAGR,Palestinian Authority
+EMPATAGR,Panama
+EMPATAGR,Peru
+EMPATAGR,Philippines
+EMPATAGR,Republic of Moldova
+EMPATAGR,Thailand
+EMPATAGR,Ukraine
+EMPATAGR,Uruguay
+EMPATAGR,Uzbekistan
+PERSEVAGR,Albania
+PERSEVAGR,Baku - Azerbaijan
+PERSEVAGR,Brunei Darussalam
+PERSEVAGR,Dominican Republic
+PERSEVAGR,El Salvador
+PERSEVAGR,Georgia
+PERSEVAGR,Indonesia
+PERSEVAGR,Jordan
+PERSEVAGR,Kazakhstan
+PERSEVAGR,Kosovo
+PERSEVAGR,Malaysia
+PERSEVAGR,Mongolia
+PERSEVAGR,Morocco
+PERSEVAGR,North Macedonia
+PERSEVAGR,Palestinian Authority
+PERSEVAGR,Panama
+PERSEVAGR,Philippines
+PERSEVAGR,Qatar
+PERSEVAGR,Saudi Arabia
+PERSEVAGR,Thailand
+PERSEVAGR,United Arab Emirates
+PERSEVAGR,Uzbekistan
+STRESAGR,Colombia
+STRESAGR,Mexico
+STRESAGR,Albania
+STRESAGR,Argentina
+STRESAGR,Baku - Azerbaijan
+STRESAGR,Bulgaria
+STRESAGR,Dominican Republic
+STRESAGR,El Salvador
+STRESAGR,Georgia
+STRESAGR,Indonesia
+STRESAGR,Jamaica
+STRESAGR,Jordan
+STRESAGR,Kazakhstan
+STRESAGR,Kosovo
+STRESAGR,Malaysia
+STRESAGR,Mongolia
+STRESAGR,Montenegro
+STRESAGR,Morocco
+STRESAGR,North Macedonia
+STRESAGR,Palestinian Authority
+STRESAGR,Panama
+STRESAGR,Peru
+STRESAGR,Philippines
+STRESAGR,Qatar
+STRESAGR,Republic of Moldova
+STRESAGR,Saudi Arabia
+STRESAGR,Thailand
+STRESAGR,United Arab Emirates
+STRESAGR,Uzbekistan
+IMAGINE,Belgium
+IMAGINE,Germany
+IMAGINE,Mexico
+IMAGINE,Spain
+IMAGINE,Switzerland
+IMAGINE,Brunei Darussalam
+IMAGINE,Kazakhstan
+IMAGINE,Macao - China
+IMAGINE,Malaysia
+IMAGINE,Peru
+IMAGINE,Philippines
+IMAGINE,Republic of Moldova
+IMAGINE,Singapore
+IMAGINE,Thailand
+FEELLAH,Italy
+FEELLAH,Slovenia
+FEELLAH,Spain
+FEELLAH,Brunei Darussalam
+FEELLAH,Cambodia
+FEELLAH,Macao - China
+LEARRES,Austria
+LEARRES,Czech Republic
+LEARRES,Estonia
+LEARRES,Germany
+LEARRES,Italy
+LEARRES,Latvia
+LEARRES,Netherlands
+LEARRES,Poland
+LEARRES,Sweden

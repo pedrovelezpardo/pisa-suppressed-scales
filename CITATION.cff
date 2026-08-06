@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+title: >-
+  pisa-suppressed-scales: what PISA 2022's internal-consistency
+  rule discards, and what a single-valence scale would have
+  recovered
+message: >-
+  If you use this software or the derived data, please cite it
+  using the metadata below.
+type: software
+authors:
+  - given-names: Pedro
+    family-names: Vélez-Pardo
+    email: pvelez@ces.edu.co
+    affiliation: Universidad CES, Programa de Psicología, Medellín, Colombia
+    orcid: 'https://orcid.org/0009-0006-3850-0440'
+repository-code: 'https://github.com/pedrovelezpardo/pisa-suppressed-scales'
+abstract: >-
+  Code and derived data for a re-analysis of the seven
+  social-and-emotional-skills scales of the PISA 2022 Student
+  Questionnaire. PISA 2022 suppresses a country's scale score when
+  any of its country-by-language groups has a Cronbach's alpha
+  below 0.60; 158 country-by-construct cells were suppressed on
+  that criterion. This repository contains a from-scratch IRT
+  estimator (graded response, generalised partial credit and
+  bifactor models, validated against mirt and against the
+  published OECD indices), the full analysis pipeline, and the
+  counterfactual showing that in 157 of those 158 cells a
+  single-valence half of the scale would have met the OECD's own
+  threshold in every one of the country's language groups.
+keywords:
+  - PISA 2022
+  - social and emotional skills
+  - reverse-worded items
+  - wording effects
+  - Cronbach's alpha
+  - internal consistency
+  - cross-national comparability
+  - item response theory
+  - large-scale assessment
+license: MIT
+version: 1.0.0
+date-released: '2026-08-06'

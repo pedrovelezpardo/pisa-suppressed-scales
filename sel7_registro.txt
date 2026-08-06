@@ -1,0 +1,117 @@
+==============================================================================
+BATERÍA SOCIOEMOCIONAL DE PISA 2022 — siete constructos
+==============================================================================
+  Asertividad            10 ítems,  3 invertidos
+  Cooperación            10 ítems,  5 invertidos
+  Curiosidad             10 ítems,  2 invertidos
+  Control emocional      10 ítems,  7 invertidos
+  Empatía                10 ítems,  3 invertidos
+  Perseverancia          10 ítems,  4 invertidos
+  Resistencia al estrés  10 ítems,  5 invertidos
+
+leyendo el .SAV (70 ítems + 7 índices) ...
+  613,744 filas
+  [LENGUA] Asertividad: países con dos o más grupos de lengua grandes: ARE, BEL, CAN, CHE, ESP, EST, ITA, KAZ, LVA, MDA, MKD, MYS, QAT, ROU
+
+  [GUARDADO] Asertividad: omega=0.822  sin índice 30/75  Spearman(omega, straightlining) = +0.681 [con straightliners dentro: +0.800]  (75 países, 73 convergidos)  [25.4 min]
+  [LENGUA] Cooperación: países con dos o más grupos de lengua grandes: ARE, BEL, CAN, CHE, ESP, EST, ITA, KAZ, LVA, MDA, MKD, MYS, QAT, ROU
+
+  [GUARDADO] Cooperación: omega=0.822  sin índice 33/72  Spearman(omega, straightlining) = +0.187 [con straightliners dentro: +0.719]  (72 países, 72 convergidos)  [29.0 min]
+  [LENGUA] Curiosidad: países con dos o más grupos de lengua grandes: ARE, BEL, CAN, CHE, ESP, EST, ITA, KAZ, LVA, MDA, MKD, MYS, QAT, ROU
+
+  [GUARDADO] Curiosidad: omega=0.672  sin índice 4/76  Spearman(omega, straightlining) = +0.564 [con straightliners dentro: +0.787]  (76 países, 46 convergidos)  [37.4 min]
+  [ALTERNA] Control emocional: 7 de 10 ítems son invertidos; se ajusta también con el factor de método sobre los directos
+  [LENGUA] Control emocional: países con dos o más grupos de lengua grandes: ARE, CAN, CHE, ESP, EST, ITA, KAZ, LVA, MDA, MKD, MYS, QAT, ROU
+
+  [GUARDADO] Control emocional: omega=0.768  sin índice 12/73  Spearman(omega, straightlining) = +0.389 [con straightliners dentro: -0.173]  (73 países, 63 convergidos)  [50.1 min]
+  [LENGUA] Empatía: países con dos o más grupos de lengua grandes: ARE, BEL, CAN, CHE, ESP, EST, ITA, KAZ, LVA, MDA, MKD, MYS, QAT, ROU
+
+  [GUARDADO] Empatía: omega=0.773  sin índice 28/71  Spearman(omega, straightlining) = +0.630 [con straightliners dentro: +0.826]  (71 países, 43 convergidos)  [40.0 min]
+  [LENGUA] Perseverancia: países con dos o más grupos de lengua grandes: ARE, BEL, CAN, CHE, ESP, EST, ITA, KAZ, LVA, MDA, MKD, MYS, QAT, QAZ, ROU
+
+  [GUARDADO] Perseverancia: omega=0.727  sin índice 22/72  Spearman(omega, straightlining) = +0.646 [con straightliners dentro: +0.862]  (72 países, 70 convergidos)  [28.1 min]
+  [LENGUA] Resistencia al estrés: países con dos o más grupos de lengua grandes: ARE, BEL, CAN, CHE, ESP, EST, ITA, KAZ, LVA, MDA, MKD, MYS, QAT, ROU
+
+  [GUARDADO] Resistencia al estrés: omega=0.735  sin índice 29/71  Spearman(omega, straightlining) = +0.825 [con straightliners dentro: +0.899]  (71 países, 71 convergidos)  [28.3 min]
+
+------------------------------------------------------------------------------
+RESULTADO 1 — réplica a nivel de país, una por constructo
+------------------------------------------------------------------------------
+             etiqueta  n_invertidos  omega_global  spearman_omega_sl  paises_ajustados  paises_convergidos
+          Cooperación             5         0.822              0.187                72                  72
+Resistencia al estrés             5         0.735              0.825                71                  71
+          Asertividad             3         0.822              0.681                75                  73
+              Empatía             3         0.773              0.630                71                  43
+        Perseverancia             4         0.727              0.646                72                  70
+    Control emocional             7         0.768              0.389                73                  63
+           Curiosidad             2         0.672              0.564                76                  46
+
+  Spearman positivo en 7 de 7 constructos; mediana +0.630
+
+------------------------------------------------------------------------------
+RESULTADO 2 — predicción a nivel de constructo
+------------------------------------------------------------------------------
+             etiqueta  omega_global  sin_indice  paises  pct_sin
+          Cooperación          0.82          33      72    45.83
+Resistencia al estrés          0.73          29      71    40.85
+          Asertividad          0.82          30      75    40.00
+              Empatía          0.77          28      71    39.44
+        Perseverancia          0.73          22      72    30.56
+    Control emocional          0.77          12      73    16.44
+           Curiosidad          0.67           4      76     5.26
+
+  omega_global vs. % sin índice: Spearman = +0.714 (p = 0.071, n = 7 constructos)
+  NOTA: con siete constructos no hay poder. Esta prueba es descriptiva;
+  la que sostiene el mecanismo es la de nivel de país, arriba.
+
+------------------------------------------------------------------------------
+PRUEBA DE ROBUSTEZ — straightliners dentro y fuera de la calibración
+------------------------------------------------------------------------------
+  Si la asociación viviera de tener a los straightliners dentro del ajuste,
+  al sacarlos tendría que desplomarse. Las dos columnas salen de la misma
+  corrida y de ajustes en frío, no encadenados.
+  Cooperación            sin straightliners +0.187   con ellos dentro +0.719   (omega mediana 0.814 vs 0.911)
+  Resistencia al estrés  sin straightliners +0.825   con ellos dentro +0.899   (omega mediana 0.721 vs 0.847)
+  Asertividad            sin straightliners +0.681   con ellos dentro +0.800   (omega mediana 0.757 vs 0.919)
+  Empatía                sin straightliners +0.630   con ellos dentro +0.826   (omega mediana 0.753 vs 0.879)
+  Perseverancia          sin straightliners +0.646   con ellos dentro +0.862   (omega mediana 0.704 vs 0.870)
+  Control emocional      sin straightliners +0.389   con ellos dentro -0.173   (omega mediana 0.701 vs 0.767)
+  Curiosidad             sin straightliners +0.564   con ellos dentro +0.787   (omega mediana 0.681 vs 0.850)
+
+------------------------------------------------------------------------------
+CONTROL DEL CONFUSOR DE RENDIMIENTO LECTOR
+------------------------------------------------------------------------------
+  La media de lectura del país predice a la vez omega y el straightlining.
+  La columna 'parcial' es lo que queda de la asociación al controlarla.
+  Asertividad            n=75  bruta +0.681   omega~lectura -0.892   parcial +0.207 (p=0.0741)
+  Cooperación            n=72  bruta +0.187   omega~lectura -0.257   parcial -0.001 (p=0.9930)
+  Curiosidad             n=76  bruta +0.564   omega~lectura -0.740   parcial +0.168 (p=0.1471)
+  Control emocional      n=73  bruta +0.389   omega~lectura -0.409   parcial +0.127 (p=0.2828)
+  Empatía                n=71  bruta +0.630   omega~lectura -0.830   parcial -0.059 (p=0.6277)
+  Perseverancia          n=72  bruta +0.646   omega~lectura -0.840   parcial -0.009 (p=0.9414)
+  Resistencia al estrés  n=71  bruta +0.825   omega~lectura -0.817   parcial +0.427 (p=0.0002)
+
+  [CENSURA] ajustes con al menos una carga general pegada a su cota: 101 de 510. En ellos omega es un valor censurado, no una
+  estimación puntual: ordena bien pero no se puede reportar como 'x % de
+  varianza de método'. Reportar en su lugar a_g de los ítems invertidos.
+
+  [EMOCOAGR] control emocional tiene 7 de 10 ítems invertidos: el factor de
+  método se define sobre la MAYORÍA de los ítems y deja de ser distinguible
+  del general. Su omega no es comparable con el de los demás constructos y su
+  signo se invierte en los países con más straightlining. Excluirlo de la
+  comparación entre constructos.
+
+--- AMÉRICA LATINA: constructos sin índice publicado ---
+  ARG: 2 de 7 constructos sin índice   omega mediana 0.834
+  BRA: 2 de 7 constructos sin índice   omega mediana 0.779
+  CHL: 0 de 7 constructos sin índice   omega mediana 0.770
+  COL: 3 de 7 constructos sin índice   omega mediana 0.875
+  CRI: 1 de 7 constructos sin índice   omega mediana 0.673
+  DOM: 5 de 7 constructos sin índice   omega mediana 0.970
+  GTM: 1 de 3 constructos sin índice   omega mediana 0.888
+  JAM: 3 de 7 constructos sin índice   omega mediana 0.774
+  MEX: 3 de 7 constructos sin índice   omega mediana 0.849
+  PAN: 5 de 7 constructos sin índice   omega mediana 0.851
+  PER: 3 de 7 constructos sin índice   omega mediana 0.794
+  SLV: 4 de 7 constructos sin índice   omega mediana 0.928
+  URY: 1 de 7 constructos sin índice   omega mediana 0.765
